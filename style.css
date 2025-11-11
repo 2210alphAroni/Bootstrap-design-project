@@ -1,0 +1,78 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(30deg, #fff 0%, #fff 50%, #f3ccff 70%, #ccfff0 100%);
+  color: #222;
+}
+
+/* Navbar */
+.logo-circle {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  background: #8b3dff;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  margin-right: -5px;
+  
+  font-size: small;
+}
+
+.nav-link {
+  color: #222 !important;
+  font-weight: 500;
+  margin: 0 5px;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #8b3dff !important;
+}
+
+.btn-primary {
+  background: #8b3dff;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #6f2adf;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  
+}
+
+.hero-image .img-fluid {
+  border-radius: 20px;
+  background-color: #fff;
+}
+
+.stats-box {
+  background-color: #f8f1ff;
+  padding: 15px;
+  height: 116px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .hero-section {
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 30px;
+  }
+
+
+  .logo-circle {
+  line-height: 30px;
+  margin-right: -5px;
+}
+
+}
